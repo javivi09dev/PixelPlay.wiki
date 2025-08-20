@@ -1,0 +1,1 @@
+This mod is supposed to work for Kindly Klan's events. Be aware that bugs can happen.
